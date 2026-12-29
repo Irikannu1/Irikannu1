@@ -1,16 +1,29 @@
-## Hi there 👋
+# Stanley Chimezie Irikannu
 
-<!--
-**Irikannu1/Irikannu1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Artist and communication designer in Dortmund, Germany.
 
-Here are some ideas to get you started:
+I make illustration and painting and motion design and UX and UI design. My own picture world grows from real paintings and sketches and figures and colour and story.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Website: https://ahumanbrain.de
+
+Illustration and sketches: https://ahumanbrain.de/illustrations.html
+
+Shop: https://ahumanbrain.de/shop.html
+
+LinkedIn: https://www.linkedin.com/in/Irikannu/
+
+Hugging Face: https://huggingface.co/Ahumanbrain
+
+## Games by crossbreedgames
+
+Plantain Run: https://crossbreedgames.itch.io/plantain-run
+
+Herbalist Racing: https://crossbreedgames.itch.io/herbalist-racing
+
+Plantain Run on Hugging Face: https://huggingface.co/spaces/Ahumanbrain/plantain-run
+
+## Work with me
+
+I am open for illustration commissions and commissioned paintings and exhibitions and design work in 2027.
+
+Contact through https://ahumanbrain.de/contact.html
